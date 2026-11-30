@@ -1,0 +1,270 @@
+
+/* General Design */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+nav {
+    background: rgba(20, 35, 55, 0.95);
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+}
+
+nav h2 {
+    letter-spacing: 1px;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: #70d6ff;
+}
+
+/* Home Section */
+.home {
+    min-height: 550px;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+
+    /* ADD YOUR LANDSCAPE BACKGROUND HERE */
+    background-image:
+        linear-gradient(rgba(10, 25, 45, 0.65),
+        rgba(10, 25, 45, 0.65)),
+        url("background.gif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.home img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.home h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.home p {
+    font-size: 17px;
+}
+
+/* Explore Button */
+.explore {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #70d6ff;
+    color: #142337;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.explore:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* All Sections */
+section:not(.home) {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #193b5a;
+}
+
+/* About Section */
+#about {
+    background: white;
+    border-radius: 15px;
+    margin: 30px auto;
+    max-width: 1100px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+#about p {
+    margin-bottom: 12px;
+}
+
+/* Skills and Projects */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+    border-bottom: 4px solid #70d6ff;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    color: #193b5a;
+    margin-bottom: 10px;
+}
+
+/* Contact Section */
+#contact {
+    background: #eaf2f8;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccd6df;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: #193b5a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3498db;
+}
+
+/* Footer */
+footer {
+    background: #142337;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home {
+        min-height: 500px;
+        padding: 70px 15px;
+    }
+
+    .home h1 {
+        font-size: 28px;
+    }
+
+    .home p {
+        font-size: 15px;
+    }
+
+    section:not(.home) {
+        padding: 45px 20px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
+
+
+
+.home {
+    position: relative;
+    overflow: visible;
+    margin-bottom: 70px;
+}
+
